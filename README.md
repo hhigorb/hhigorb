@@ -27,7 +27,7 @@ me.say_hi()
 
 ### Contacts
 
-- 💬 You can find me on LinkedIn: [LinkedIn](https://www.linkedin.com/in/hhigorb)
+- 💬 You can find me on LinkedIn: [Higor Silva](https://www.linkedin.com/in/hhigorb)
 
 - 📨 Or maybe send me an email: [Outlook](mailto:hhigorb@outlook.com)
 
